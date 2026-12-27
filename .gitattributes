@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+*.zip binary
+*.mcpack binary
+*.mcaddon binary
+*.mcworld binary
+*.png binary
+*.tga binary
+*.ogg binary
+*.fsb binary
