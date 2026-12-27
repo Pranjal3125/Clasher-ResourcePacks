@@ -1,0 +1,10 @@
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# IDEs
+.vscode/
+.idea/
